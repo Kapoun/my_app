@@ -1,0 +1,8 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    float: left;
+    width: 50%;
+    padding: 100px;
+}

@@ -1,0 +1,31 @@
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.about h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    text-align: center;
+}
+
+.ourhistory ,.ourmission {
+    padding: 2rem;
+    text-align: left;
+    max-width: 600px;
+}
+
+.our-ministry {
+    padding: 2rem;
+    text-align: left;
+    max-width: 600px;
+}
+
